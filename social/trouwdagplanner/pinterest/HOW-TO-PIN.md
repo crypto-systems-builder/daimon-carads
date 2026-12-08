@@ -13,3 +13,13 @@ DON'T use "Save from URL": it locks the pin link to the image URL and Edit Pin h
 Pin rules: 2:3, photo first, short search-style title, one button, link to the matching guide, facts only from the live guide.
 Live pins (8 Dec 2026): ceremoniemeester -> /gidsen/ceremoniemeester-en-getuigen; net verloofd -> /gidsen; een plek -> trouwdagplanner.com.
 Photos: Pexels 37907761, 10075092, 12954015 (free licence).
+
+## RULE (Jonathan, 8 Dec 2026): looks first
+People fill boards with LOOKS (bouquets, tables, venues, dresses, colours), so ~80% of pins are clean inspiration photos:
+full-bleed photo, only a tiny "Trouwdagplanner" mark bottom-right (window.cleanPin in the tab), keyword-rich Dutch title,
+a description that describes the look + one line pointing to the matching guide, link = that guide.
+~20% are checklist/guide pins with text (they get saved to "planning" boards).
+Boards now: Bruidsboeketten en bloemen · Buiten trouwen · Tafeldecoratie bruiloft · Trouwlocaties · Bruiloft plannen en checklists · Ceremoniemeester en draaiboek.
+Live 8 Dec: 7 inspiration pins (Pexels 31046060, 10838755, 15928592, 13326534, 38961942, 9443497, 19870036) + 3 guide pins.
+Next ideas: trouwjurk (9936328 -> trouwjurk-trouwpak guide), ringen (17833396 -> trouwringen guide), winter/herfst looks, colour palettes.
+Photos: Pexels or Unsplash only (free licence). No AI images on Pinterest until the AI-label question is settled.
