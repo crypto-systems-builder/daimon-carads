@@ -4,6 +4,9 @@ Status: APPROVED by Jonathan 4 Dec 2026 03:23 ("you do it all go for it"). Sched
 Channel now: Facebook page Trouwdagplanner (via Claude Daimon). Instagram gets the same posts once @trouwdagplanner is linked to the page.
 Times are Amsterdam time.
 
+HASHTAG RULE (8 Dec 2026, applies to every week): Instagram allows max 5 hashtags per post. Use exactly 5, picked from ../hashtags.md (1 broad + 2 medium + 1-2 niche, #trouwdagplanner on app posts), never the same set two weeks in a row. P1/P2 below went out with 6 before this rule.
+
+
 ## P1 · Sat 5 Dec 19:30 · Reel · pillar: De droom
 File: p1-droomdag/reel.mp4 (10 s, 9:16, soft music; hero film 2012_NL, AI-made, same as the site's welcome film)
 Caption:
