@@ -19,7 +19,9 @@ People fill boards with LOOKS (bouquets, tables, venues, dresses, colours), so ~
 full-bleed photo, only a tiny "Trouwdagplanner" mark bottom-right (window.cleanPin in the tab), keyword-rich Dutch title,
 a description that describes the look + one line pointing to the matching guide, link = that guide.
 ~20% are checklist/guide pins with text (they get saved to "planning" boards).
-Boards now: Bruidsboeketten en bloemen · Buiten trouwen · Tafeldecoratie bruiloft · Trouwlocaties · Bruiloft plannen en checklists · Ceremoniemeester en draaiboek.
+Boards now (8): Bruidsboeketten en bloemen · Buiten trouwen · Tafeldecoratie bruiloft · Trouwlocaties · Trouwjurken · Trouwringen · Bruiloft plannen en checklists · Ceremoniemeester en draaiboek.
 Live 8 Dec: 7 inspiration pins (Pexels 31046060, 10838755, 15928592, 13326534, 38961942, 9443497, 19870036) + 3 guide pins.
-Next ideas: trouwjurk (9936328 -> trouwjurk-trouwpak guide), ringen (17833396 -> trouwringen guide), winter/herfst looks, colour palettes.
+Live 10 Dec: dress 9936328 -> trouwjurk-trouwpak-kosten-levertijd (board Trouwjurken), rings 17833396 -> trouwringen-kosten-levertijd (board Trouwringen). 12 pins total.
+Next ideas: winter/herfst looks, colour palettes, trouwpak look, more dresses/rings so the new boards fill up.
+NOTE (10 Dec): fetch() of Pexels fails inside the Pinterest tab now; load the photo with new Image() + crossOrigin='anonymous', then drawImage (works).
 Photos: Pexels or Unsplash only (free licence). No AI images on Pinterest until the AI-label question is settled.
