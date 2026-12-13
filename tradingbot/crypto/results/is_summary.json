@@ -1,0 +1,63 @@
+{
+ "n_trials": 36,
+ "median_mean_R": -0.10247990965080547,
+ "share_positive": 0.1388888888888889,
+ "share_beating_random_p95": 0.0,
+ "candidate": null,
+ "reel_default": {
+  "config_id": "n3_a3_m3_long",
+  "params": {
+   "n": 3,
+   "a": 3,
+   "m": 3,
+   "side": "long"
+  },
+  "split": "is",
+  "trades": 150,
+  "mean_R": -0.10458371057405481,
+  "t": -0.6467514974984144,
+  "win_rate": 0.24666666666666667,
+  "pf": 0.8747232098892684,
+  "total_R": -15.687556586108222,
+  "max_dd_R": -41.39990660369259,
+  "per_symbol": {
+   "BTCUSDT": {
+    "trades": 75,
+    "mean_R": 0.26053465441621665,
+    "t": 0.9908084239710031,
+    "win_rate": 0.3333333333333333,
+    "pf": 1.3497805102345861,
+    "total_R": 19.540099081216248,
+    "max_dd_R": -13.244792626048117
+   },
+   "ETHUSDT": {
+    "trades": 75,
+    "mean_R": -0.46970207556432597,
+    "t": -2.6032076551876204,
+    "win_rate": 0.16,
+    "pf": 0.49209889122858513,
+    "total_R": -35.22765566732445,
+    "max_dd_R": -44.653530507215876
+   }
+  },
+  "stress_mean_R": -0.20228051499266006,
+  "base_median": -0.083003167206885,
+  "base_p10": -0.27876806295952233,
+  "base_p90": 0.13333121878288678,
+  "base_p95": 0.19513450456065956,
+  "pct_vs_base": 0.443,
+  "stop_rate": 0.7533333333333333,
+  "avg_rr": 3.706454601547958,
+  "avg_bars": 8.006666666666666,
+  "long_share": 1.0,
+  "neighbour_median_R": -0.05212282424882848,
+  "passes": {
+   "trades": true,
+   "both_symbols": false,
+   "beats_random_p95": false,
+   "stress": false,
+   "neighbours": false
+  },
+  "qualifies": false
+ }
+}

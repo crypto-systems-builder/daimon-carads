@@ -154,5 +154,24 @@ is labelled "expected to fail". Kill review at 30 trades or 3 months: stop if cu
 5th percentile of the backtest's distribution for that many trades. Demo funds only.
 
 ```
-RESULT       (appended below after the runs)
+RESULT       0 of 36 configs qualified; 0 of 36 beat the 95th percentile of random entries.
+             Median mean R = -0.10 per trade; 5 of 36 positive, best +0.07 (t = 0.49).
+             Reel's plain reading (n3 a3 m3 long): 150 trades, mean R -0.105, win rate 25%,
+             75% stopped out; BTC +0.26R/trade but ETH -0.47R/trade -> not a stable effect.
+             Slower pivots (n=5) were worst (-0.12 to -0.42). Random entries with the same
+             stop/target geometry: median about -0.03 to -0.17 R (pure cost drag).
+             Predictions: "no candidate" HELD. "long-only mean R in -0.05..+0.15" mostly WRONG
+             (17 of 18 long configs were below it). "`both` worse than `long`" WRONG: adding
+             the mirrored shorts helped (2018 and 2022 bear markets).
+             Self-tests passed before the run: signals unchanged when future bars are removed
+             (6 cuts), cost accounting equals a hand calculation, one position at a time.
+             OOS (2023+) was never downloaded: no candidate to test.
+CONCLUSION   KILLED as an edge: sweeping a corrective low and closing back inside did not beat
+             random entries on BTC/ETH 4h, 2017-2022. The reel teaches a drawing, not a result.
+PROCEDURE    Do: compare any entry rule against random entries with the SAME stop/target
+             geometry - under condition: the market drifted (crypto) or the rule has asymmetric
+             exits - to get: the entry's own contribution - because win rate and R:R alone
+             (25% wins at 3.7:1 here) look tradable while the entry adds nothing.
+NEXT         Forward test on BloFin demo with the reel default (bot_config.json), labelled
+             expected-to-fail, as pre-registered. Constraint is still hypothesis quality.
 ```

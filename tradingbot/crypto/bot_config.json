@@ -1,0 +1,9 @@
+{
+ "config_id": "n3_a3_m3_long",
+ "label": "reel default - no in-sample edge, expected to fail",
+ "params": {"n": 3, "a": 3, "m": 3, "side": "long"},
+ "instruments": ["BTC-USDT", "ETH-USDT"],
+ "risk_pct": 1.0,
+ "max_leverage": 3,
+ "dry_run_equity": 10000
+}

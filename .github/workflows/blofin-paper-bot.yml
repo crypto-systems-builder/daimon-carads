@@ -1,0 +1,41 @@
+name: BloFin demo paper bot
+
+# Runs a few minutes after every 4h candle close. Demo account only.
+# Needs repo secrets: BLOFIN_API_KEY, BLOFIN_API_SECRET, BLOFIN_PASSPHRASE
+# (BloFin DEMO keys, trade permission, no transfer). Without them it dry-runs.
+on:
+  schedule:
+    - cron: "7 0,4,8,12,16,20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blofin-paper-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy pandas
+      - name: Run bot
+        working-directory: tradingbot/crypto
+        env:
+          BLOFIN_API_KEY: ${{ secrets.BLOFIN_API_KEY }}
+          BLOFIN_API_SECRET: ${{ secrets.BLOFIN_API_SECRET }}
+          BLOFIN_PASSPHRASE: ${{ secrets.BLOFIN_PASSPHRASE }}
+        run: |
+          if [ -z "$BLOFIN_API_KEY" ]; then
+            echo "No BloFin demo keys set - dry run only"
+            python3 blofin_bot.py run --dry-run
+          else
+            python3 blofin_bot.py run
+            python3 blofin_bot.py status
+          fi
