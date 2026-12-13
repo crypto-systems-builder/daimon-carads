@@ -101,3 +101,58 @@ NEXT         Constraint moved from "evidence" to "hypothesis quality": the cheap
              harness? Either must be pre-registered here first.
 ```
 
+
+### 2026-12-13 — Crypto "liquidity sweep" long (rule from an Instagram reel): edge or drawing?
+
+**Status: PRE-REGISTERED (committed before any backtest of this rule ran). Results appended below.**
+
+```
+CONSTRAINT   Still "evidence of an edge". The user chose Blofin demo (BTC-USDT perps) for
+             paper trading and supplied a candidate rule from a reel. The reel shows the rule
+             on hand-drawn lines only - zero evidence either way.
+QUESTION     Do entries taken after a sweep of a corrective low earn more R per trade than
+             random long entries with the same stop/target geometry, after fees + funding?
+HYPOTHESIS   If stops cluster below a higher low inside an uptrend, then a dip below it that
+             closes back inside marks forced selling that is exhausted, so the trend resumes -
+             because liquidity taken below the low removes the sellers.
+```
+
+**Rule, made exact (4h bars, signals at bar close, fill at next bar's open):**
+1. Pivot low/high = lowest low / highest high of the n bars on each side; usable only n bars later.
+2. Impulse = latest confirmed pivot low L0 -> later confirmed pivot high H1, with H1 - L0 >= a x ATR(14).
+3. Corrective low = first confirmed pivot low L1 after H1 with L0 < L1 < H1.
+4. Sweep = a later bar trades below L1. Entry signal = a bar closes back above L1 within m bars of the
+   first sweep bar (the sweep bar itself counts). Enter long at the next open.
+5. Stop = lowest low since the sweep began - 0.1 x ATR. Target = H1. Skip if (target-entry)/(entry-stop) < 1.
+6. Setup dies if any bar closes below L0, trades above H1 before entry, or the m-bar window lapses.
+   One position per symbol. Risk 1% of equity per trade. If stop and target fall in one bar: stop first.
+7. `side=both` adds the exact mirror for shorts (the reel only shows longs).
+
+**Grid (36 configs, fixed now):** n in {2,3,5} x a in {2,3,4} x m in {1,3} x side in {long, both}.
+**Data:** Binance spot 4h, BTCUSDT + ETHUSDT (proxy for Blofin perps). In-sample = 2017-08..2022-12.
+Out-of-sample = 2023-01 onward - **not downloaded** until the candidate is frozen and committed.
+**Costs:** 0.06% taker fee + 0.02% slippage per side; funding 0.01% per 8h on notional (paid by longs,
+received by shorts). Stress = 2x fee and slippage.
+
+**Baseline that can kill it (checks the losers):** 1,000 runs of random long entries - same symbols,
+same period, same number of trades, each using a stop distance and reward:risk drawn from the strategy's
+own trades. Crypto rose a lot in-sample, so any long rule looks good; the rule must beat random longs.
+
+**Predictions:** in-sample mean R per trade between -0.05 and +0.15 for long-only; `both` worse than
+`long`; best config looks good (selection among 36) but the median config sits near the random-long
+baseline (within its 10th-90th percentile). I expect **no candidate** under the rule below (60% confident).
+
+**Selection (max 1 candidate):** highest in-sample mean R among configs with (1) >= 60 trades,
+(2) mean R > 0 on BTC and on ETH separately, (3) mean R above the 95th percentile of its random-long
+baseline, (4) stress mean R > 0, (5) median mean-R of one-step grid neighbours >= 0.5 x own.
+**OOS verdict:** PASS = mean R > 0 with t >= 1.5 AND above the 90th percentile of the OOS random-long
+baseline AND stress mean R > 0. KILL = mean R <= 0.
+
+**Paper trading is decided now, independent of the result:** the user asked for a Blofin demo bot. It
+runs with the candidate if one passes; otherwise with the reel's plain reading (n=3, a=3, m=3, long) and
+is labelled "expected to fail". Kill review at 30 trades or 3 months: stop if cumulative R is below the
+5th percentile of the backtest's distribution for that many trades. Demo funds only.
+
+```
+RESULT       (appended below after the runs)
+```
