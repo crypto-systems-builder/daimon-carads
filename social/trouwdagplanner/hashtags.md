@@ -16,7 +16,7 @@ Use ONE per post, not two.
 ## Niche per pillar
 - Droom (mood, locations): #trouwlocatie · #buitenbruiloft · #bruiloftdecoratie · #bruidsboeket (only if flowers are the topic) · #trouwjurk (only if a dress is shown)
 - Plannen (steps, money, lists): #trouwbudget · #trouwchecklist · #bruiloftplanning · #draaiboek
-- Regie (day itself, team): #ceremoniemeester · #getuigen · #draaiboek · #weddingplanner (only for planner-type content)
+- Regie (day itself, team): #ceremoniemeester · #getuigen · #draaiboek · #weddingplanner (only for planner-type content) · #bruiloftdj (only if music is the topic)
 - App: #trouwdagplanner (brand, every app post)
 
 ## Don't
@@ -35,5 +35,11 @@ P1 #bruid #bruiloftinspiratie #trouwen2027 #bruidsboeket #bruiloftdecoratie
 P2 #trouwen #netverloofd #bruiloftplannen #trouwbudget #trouwchecklist
 P3 #bruiloft #trouwdag #trouwenin2027 #buitenbruiloft #draaiboek
 P4 #huwelijk #verloofd #trouwen2027 #trouwdagplanner #bruiloftplanning
+
+## Week 51 sets used (19-24 Dec 2026)
+P1 #bruid #bruiloftinspiratie #trouwenin2027 #trouwjurk #netverloofd
+P2 #trouwen #verloofd #bruiloftplannen #trouwchecklist #trouwen2027
+P3 #huwelijk #trouwdag #trouwen2027 #draaiboek #bruiloftdj (#bruiloftdj is new: niche tag for music posts, Regie pillar)
+P4 #bruiloft #netverloofd #trouwenin2027 #trouwdagplanner #trouwbudget
 
 Sources: IG 5-tag limit (Meta, Dec 2025); NL counts from tagsfinder.com/nl-nl/related/trouwen (8 Dec 2026).
