@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
 """Patch the Daimon Media home page head for search listings. Idempotent.
-Usage: python3 apply.py /path/to/webroot   (expects index.html there; copies the static files beside it)
-Makes index.html.bak-20261216 before the first change."""
+Usage: python3 apply.py /path/to/webroot [backup_dir]
+(expects index.html in the web root; copies the static files beside it)
+Saves the old index.html in backup_dir before the first change. The backup is kept
+outside the web root on purpose, so it is never served. Default: ~/backups/daimonmedia-home-20261216"""
 import re, shutil, sys, os, json
 root = sys.argv[1]
 here = os.path.dirname(os.path.abspath(__file__))
 idx = os.path.join(root, 'index.html')
 h = open(idx, encoding='utf-8').read()
-bak = idx + '.bak-20261216'
+bakdir = sys.argv[2] if len(sys.argv) > 2 else os.path.expanduser('~/backups/daimonmedia-home-20261216')
+if os.path.commonpath([os.path.abspath(bakdir), os.path.abspath(root)]) == os.path.abspath(root):
+    sys.exit('backup_dir must be outside the web root')
+os.makedirs(bakdir, exist_ok=True)
+bak = os.path.join(bakdir, 'index.html')
 if not os.path.exists(bak):
     shutil.copy2(idx, bak)
 orig = h
