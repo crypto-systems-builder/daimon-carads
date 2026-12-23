@@ -1,6 +1,6 @@
 # Trouwdagplanner week 52 queue (26 to 31 Dec 2026)
 
-Status: made by the weekly task on Wed 23 Dec 2026 under Jonathan's standing approval (5 Dec 2026 01:25: "go for it no waiting plan it and let it go ... set and forget"; own words 11 Dec 2026 23:33 UTC: "from now on schedule every weekly Trouwdagplanner post without asking me. Add the 2-hour pre-flight check too.").
+Status: BUILT, NOT SCHEDULED YET (23 Dec 2026: Claude is signed out on Oracle 1, so no dry runs or cron lines yet). Made by the weekly task on Wed 23 Dec 2026 under Jonathan's standing approval (5 Dec 2026 01:25: "go for it no waiting plan it and let it go ... set and forget"; own words 11 Dec 2026 23:33 UTC: "from now on schedule every weekly Trouwdagplanner post without asking me. Add the 2-hour pre-flight check too.").
 LINK GATE (this week): trouwdagplanner.com is offline (registrar "client hold" since 17 Dec 2026). Each post may only go out if its guide page on trouwdagplanner.com answers 200 at post time. Otherwise it is skipped.
 Channels: Facebook page Trouwdagplanner + Instagram @trouwdagplanner (same posts). Times are Amsterdam time (cron 18:30 UTC, pre-flight 16:30 UTC).
 This week: 1 Reel + 3 carousels. The Reel uses free stock clips and free music, no AI video, 0 credits.
