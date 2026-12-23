@@ -42,4 +42,10 @@ P2 #trouwen #verloofd #bruiloftplannen #trouwchecklist #trouwen2027
 P3 #huwelijk #trouwdag #trouwen2027 #draaiboek #bruiloftdj (#bruiloftdj is new: niche tag for music posts, Regie pillar)
 P4 #bruiloft #netverloofd #trouwenin2027 #trouwdagplanner #trouwbudget
 
+## Week 52 sets used (26-31 Dec 2026)
+P1 #trouwen #bruiloftinspiratie #trouwenin2027 #trouwlocatie #buitenbruiloft
+P2 #bruiloft #netverloofd #bruiloftplannen #trouwbudget #trouwfotograaf (#trouwfotograaf is new: niche tag for photo posts, Plannen pillar)
+P3 #huwelijk #trouwdag #trouwen2027 #bruiloftplanning #trouwambtenaar (#trouwambtenaar is new: niche tag for ceremony posts, Regie pillar)
+P4 #trouwen #verloofd #trouwen2027 #ceremoniemeester #trouwdagplanner
+
 Sources: IG 5-tag limit (Meta, Dec 2025); NL counts from tagsfinder.com/nl-nl/related/trouwen (8 Dec 2026).
