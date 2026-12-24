@@ -1,0 +1,8 @@
+{
+ "verdict": "KILL - failed its backtest, demo money only",
+ "paper_start": "2026-12-24",
+ "start_equity": 10000,
+ "max_loss": 0.20,
+ "rebalance_band": 0.10,
+ "confirm_wait_s": 1
+}
