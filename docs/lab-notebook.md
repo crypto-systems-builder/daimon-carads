@@ -175,3 +175,44 @@ PROCEDURE    Do: compare any entry rule against random entries with the SAME sto
 NEXT         Forward test on BloFin demo with the reel default (bot_config.json), labelled
              expected-to-fail, as pre-registered. Constraint is still hypothesis quality.
 ```
+
+
+### 2026-12-24 — Multi-asset trend (FX + gold/silver + indices), one fixed rule: tradable at retail CFD costs?
+
+**Status: PRE-REGISTERED (committed before this rule was run). Results appended below.**
+
+```
+CONSTRAINT   Still "evidence of an edge". 0/156 FX-only and 0/36 crypto configs passed. This is question (1)
+             from the 2026-11-24 NEXT line.
+QUESTION     Does ONE volatility-targeted, always-in trend rule on 14 markets earn net Sharpe >= 0.4 after
+             retail CFD costs, 2007-06 to 2026-12-23?
+HYPOTHESIS   If trend is spread over FX, metals and indices, then it beats FX-only trend - because the
+             markets trend at different times, so the same weak edge is diversified over more bets.
+```
+
+**Rule (one config, no grid).** Markets: EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD, gold, silver,
+US500, US100, DE40, UK100, J225. Signal = average of sign(return over 21, 63, 252 days). Weight = signal x
+(10% / annualised 60-day EWMA vol) x 2.5 / 14. Total gross exposure capped at 5x equity. Rebalance weekly:
+signal from the last close of the week, filled one full trading day later.
+
+**Data:** Yahoo daily closes, FRED short rates. One-day FX/metal spikes > 5% that reverse by > 80% the next day are
+treated as bad ticks. NZ rate series ends 2024-12 (held flat after).
+
+**Costs.** One-way spread+slippage: FX 1bp, gold 2bp, silver 8bp, indices 2bp. Overnight financing: short rate
+plus a broker markup per year on BOTH sides: FX 1%, metals and indices 4%. Assumed dividends: US500 2%, US100 1%,
+UK100 3.7%, J225 1.8%, DE40 0 (total-return index). Stress = 2x spreads and +1%/yr markup.
+Diagnostic only (cannot make it pass): futures-like costs, markup 0.3%.
+
+**Baselines:** (a) 1,000 runs with each market's signal shifted in time by a random offset (same persistence, no
+information); (b) always-long with identical sizing - trend must not just be "own stocks and gold".
+
+**Verdict, fixed now.** PASS = net Sharpe >= 0.4 AND positive in both 2007-2014 and 2015-2026 AND stress
+Sharpe >= 0.2 AND above the 95th percentile of baseline (a). STRONG = PASS + t >= 2 + Sharpe above (b).
+KILL = net Sharpe < 0.2. Between = WEAK. No re-tuning after seeing the result.
+
+**Predictions:** net Sharpe 0.15-0.45, best in 2008/2014/2022, max drawdown 15-30%; financing markup is the biggest
+cost. 35% chance of PASS. **Honesty note:** published research on trend (e.g. to 2012) is known to me, so this is
+not a blind test; and it looks at 2020+ daily FX, which the FXCM study keeps sealed - that sealed set is
+therefore no longer clean for daily FX trend.
+
+**Decided now:** the demo bot is built whatever the verdict, demo funds only, labelled with the verdict.
