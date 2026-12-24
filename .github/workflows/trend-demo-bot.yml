@@ -1,0 +1,41 @@
+name: Trend demo bot
+
+# Weekdays. Demo account only (host is hard-coded). Without the three secrets it only does the paper run.
+on:
+  schedule:
+    - cron: "23 14 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: trend-demo-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: tradingbot/trend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy pandas
+      - run: python3 test_bot.py
+      - name: Paper targets and simulated record
+        run: python3 bot.py paper
+      - name: Trade the demo account
+        if: ${{ !cancelled() }}
+        env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+        run: |
+          if [ -z "$CAPITAL_API_KEY" ]; then echo "No demo keys set: paper run only"; exit 0; fi
+          python3 bot.py run
+          python3 bot.py status

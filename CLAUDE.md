@@ -252,3 +252,11 @@ hypothesis, prediction, result (failures included), constraint found, and the
 procedure in `Do X, under condition C, to get Y — because Z` form. Read it before
 starting related work — re-running a logged dead end is the cheapest waste to avoid.
 Keep `CLAUDE.md` for the doctrine; keep results in the notebook.
+
+---
+
+## Working with the owner
+
+- **Recommend an effort level** (low / medium / high / max, and whether ultracode is worth it) in one line at the
+  start of each new task, and again when the kind of work changes. Default: high for building or research,
+  medium for routine tweaks and setup.

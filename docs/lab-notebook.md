@@ -216,3 +216,22 @@ not a blind test; and it looks at 2020+ daily FX, which the FXCM study keeps sea
 therefore no longer clean for daily FX trend.
 
 **Decided now:** the demo bot is built whatever the verdict, demo funds only, labelled with the verdict.
+
+```
+RESULT       KILL. Net Sharpe -0.19 (t -0.85), -2.0%/yr, max drawdown -53%. 2007-14 +0.26, 2015-26 -0.52.
+             Stress -0.42. Below always-long (+0.12). Above the 95th percentile of time-shifted signals (-0.06).
+             Per year: price moves +1.8%, carry +0.1%, broker financing markup -3.1%, spreads -0.5%.
+             Before costs Sharpe +0.22; with futures-like costs +0.11. FX alone -0.08 net.
+             Predictions: "0.15-0.45" WRONG; "drawdown 15-30%" WRONG; "financing is the biggest cost" HELD;
+             "best in 2008/2014/2022" WRONG for 2014 and 2022 (both negative).
+             Data check after the result: Yahoo has one bad EURUSD tick (2008-12-08, +15%) the cleaner missed.
+             Same rule on Federal Reserve FX rates: Sharpe -0.23, same verdict. The first run's per-class figures
+             were NaN from a masking bug; fixed, no other number changed.
+CONCLUSION   KILLED. The signals beat shifted ones, but the edge before costs is too small to pay retail CFD
+             financing. Cheaper execution alone does not rescue it.
+PROCEDURE    Do: price the overnight financing before testing a rule that holds positions for weeks - under
+             condition: CFDs - to get: an early kill, because ~3%/yr of drag needs a gross Sharpe near 0.8 to pass.
+NEXT         (1) Does any rule that is flat overnight beat spread costs? The London-session family already failed, so
+             it needs a new mechanism, not a new parameter. (2) Can the owner name one specific trader or method
+             precisely enough to test? Either gets pre-registered here first.
+```
