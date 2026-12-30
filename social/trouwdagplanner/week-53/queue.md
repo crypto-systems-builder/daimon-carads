@@ -1,6 +1,6 @@
 # Trouwdagplanner week 53 queue (2 to 7 Jan 2027)
 
-Status: BUILT, NOT SCHEDULED YET (30 Dec 2026). Made by the weekly task on Wed 30 Dec 2026 under Jonathan's standing approval (5 Dec 2026 01:25: "go for it no waiting plan it and let it go ... set and forget"; own words 11 Dec 2026 23:33 UTC: "from now on schedule every weekly Trouwdagplanner post without asking me. Add the 2-hour pre-flight check too.").
+Status: SCHEDULED on Oracle 1 (30 Dec 2026), link-gated. Made by the weekly task on Wed 30 Dec 2026 under Jonathan's standing approval (5 Dec 2026 01:25: "go for it no waiting plan it and let it go ... set and forget"; own words 11 Dec 2026 23:33 UTC: "from now on schedule every weekly Trouwdagplanner post without asking me. Add the 2-hour pre-flight check too.").
 CARRIED OVER FROM WEEK 52: these 4 posts were built and checked on 23 Dec but never scheduled (server login expired, domain offline), so none of them was published. New topics would only have added to the pile. Media are identical to week 52; only the dates changed, and "Fijne jaarwisseling!" was removed from the P4 caption. Do NOT also schedule week-52.
 LINK GATE: trouwdagplanner.com is offline (registrar "client hold" since 17 Dec 2026, re-checked 30 Dec 19:32 UTC). Each post may only go out if its guide page on trouwdagplanner.com answers 200 at post time. Otherwise it is skipped.
 CRON: 18:30 UTC, pre-flight 16:30 UTC, on 2, 3, 5 and 7 January. The year guard must be 2027, not 2026.
@@ -54,7 +54,8 @@ Result: PASS (4/4).
 - Reel: 1080x1920, 30 fps, h264 + AAC 48 kHz, 26.4 s. Six frames viewed: text readable, sources on the figure frames.
 Result: PASS (4/4). Dropped: none.
 
-### 4. Dry runs on Facebook and Instagram: NOT RUN YET.
+### 4. Dry runs on Facebook and Instagram (30 Dec 2026): 8 of 8 PASS.
+Media: daimonmedia.com/reels/tdp-w53-d86e4455be626166/. Cron: 4 publish lines (18:30 UTC, through link_gate.sh) + 4 pre-flight lines (16:30 UTC), year guard 2027. A post skipped by the gate is not retried and sends no Telegram; it only leaves a line in cron.log. The pre-flight does not check the domain.
 
 Not verifiable from here: the live app's Regie screen (login needed). The crops come from the 30 Nov demo screenshots.
 Unused guides left for later weeks: catering, trouwringen, kinderen op de bruiloft, trouwen in het buitenland, ouders die meebetalen (its 2026 gift tax figures need the 2027 update first).
