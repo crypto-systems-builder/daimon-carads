@@ -48,4 +48,7 @@ P2 #bruiloft #netverloofd #bruiloftplannen #trouwbudget #trouwfotograaf (#trouwf
 P3 #huwelijk #trouwdag #trouwen2027 #bruiloftplanning #trouwambtenaar (#trouwambtenaar is new: niche tag for ceremony posts, Regie pillar)
 P4 #trouwen #verloofd #trouwen2027 #ceremoniemeester #trouwdagplanner
 
+## Week 53 (2-7 Jan 2027)
+Same 4 posts and sets as week 52, which was never published.
+
 Sources: IG 5-tag limit (Meta, Dec 2025); NL counts from tagsfinder.com/nl-nl/related/trouwen (8 Dec 2026).
